@@ -1,0 +1,35 @@
+[2026-12-05T12:06:03.497+0000] {subprocess.py:93} INFO - [0m12:06:03  8 of 8 START test unique_ods_weather_hourly_city_measured_at_text .............. [RUN]
+[2026-12-05T12:06:03.517+0000] {subprocess.py:93} INFO - [0m12:06:03  7 of 8 PASS not_null_ods_weather_hourly_weather_category ....................... [[32mPASS[0m in 0.02s]
+[2026-12-05T12:06:03.519+0000] {subprocess.py:93} INFO - [0m12:06:03  8 of 8 PASS unique_ods_weather_hourly_city_measured_at_text .................... [[32mPASS[0m in 0.02s]
+[2026-12-05T12:06:03.528+0000] {subprocess.py:93} INFO - [0m12:06:03
+[2026-12-05T12:06:03.528+0000] {subprocess.py:93} INFO - [0m12:06:03  Finished running 8 data tests in 0 hours 0 minutes and 0.21 seconds (0.21s).
+[2026-12-05T12:06:03.574+0000] {subprocess.py:93} INFO - [0m12:06:03
+[2026-12-05T12:06:03.575+0000] {subprocess.py:93} INFO - [0m12:06:03  [31mCompleted with 1 error and 0 warnings:[0m
+[2026-12-05T12:06:03.575+0000] {subprocess.py:93} INFO - [0m12:06:03
+[2026-12-05T12:06:03.575+0000] {subprocess.py:93} INFO - [0m12:06:03  [31mFailure in test assert_weather_ranges (tests/assert_weather_ranges.sql)[0m
+[2026-12-05T12:06:03.576+0000] {subprocess.py:93} INFO - [0m12:06:03    Got 1 result, configured to fail if != 0
+[2026-12-05T12:06:03.576+0000] {subprocess.py:93} INFO - [0m12:06:03
+[2026-12-05T12:06:03.576+0000] {subprocess.py:93} INFO - [0m12:06:03    compiled code at target/compiled/weather_dwh/tests/assert_weather_ranges.sql
+[2026-12-05T12:06:03.577+0000] {subprocess.py:93} INFO - [0m12:06:03
+[2026-12-05T12:06:03.578+0000] {subprocess.py:93} INFO - [0m12:06:03  Done. PASS=7 WARN=0 ERROR=1 SKIP=0 TOTAL=8
+[2026-12-05T12:06:03.671+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2026-12-05T12:06:03.672+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-12-05T12:06:03.684+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-12-05T12:06:03.687+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=weather_incremental_etl, task_id=dbt_test_dq, run_id=run_4_dq_failure_demo, execution_date=20261205T120556, start_date=20261205T120601, end_date=20261205T120603
+[2026-12-05T12:06:03.696+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 59 for task dbt_test_dq (Bash command failed. The command returned a non-zero exit code 1.; 675)
+[2026-12-05T12:06:03.750+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-12-05T12:06:03.771+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-12-05T12:06:03.773+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

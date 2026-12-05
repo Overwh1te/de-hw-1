@@ -1,0 +1,12 @@
+weather_dwh:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('DWH_HOST', 'postgres') }}"
+      port: "{{ env_var('DWH_PORT', '5432') | int }}"
+      user: "{{ env_var('DWH_USER', 'airflow') }}"
+      password: "{{ env_var('DWH_PASSWORD', 'airflow') }}"
+      dbname: "{{ env_var('DWH_DB', 'weather_dwh') }}"
+      schema: public
+      threads: 2

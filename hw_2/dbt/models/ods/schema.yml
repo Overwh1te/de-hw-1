@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: ods_weather_hourly
+    description: "Очищенные и типизированные почасовые метеонаблюдения (слой ODS)"
+    columns:
+      - name: city
+        tests:
+          - not_null
+      - name: measured_at
+        tests:
+          - not_null
+      - name: temperature_c
+        tests:
+          - not_null
+      - name: relative_humidity_pct
+        tests:
+          - not_null
+      - name: weather_category
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['warm', 'mild', 'freezing', 'rain', 'rain_or_snow']
+      - name: "city || '|' || measured_at::text"
+        tests:
+          - unique

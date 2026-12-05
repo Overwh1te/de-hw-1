@@ -1,0 +1,17 @@
+  layer   | rows 
+----------+------
+ STG      |   48
+ ODS      |   48
+ DDS_SCD2 |    1
+(3 rows)
+
+ pipeline_name  |   last_loaded_ts    |    last_batch_id    |         updated_at         
+----------------+---------------------+---------------------+----------------------------
+ weather_hourly | 2024-10-02 23:00:00 | batch_2024_10_01_02 | 2026-12-05 12:01:37.442273
+(1 row)
+
+  city  | dominant_regime | avg_pressure_hpa |       dbt_valid_from       | dbt_valid_to 
+--------+-----------------+------------------+----------------------------+--------------
+ Moscow | mild            |           1004.0 | 2026-12-05 12:01:18.028582 | 
+(1 row)
+

@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw_weather
+    database: weather_dwh
+    schema: stg
+    tables:
+      - name: weather_raw
