@@ -1,0 +1,2 @@
+NOTICE:  DQ PASS: rows=7, distinct_keys=7, total_hours=168, total_precip_mm=32.00
+DO

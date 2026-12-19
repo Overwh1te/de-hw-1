@@ -1,0 +1,5 @@
+ days_cnt | weighted_avg_temp_c | sum_precip_mm | rainy_share_pct 
+----------+---------------------+---------------+-----------------
+        3 |                8.40 |         32.00 |           34.72
+(1 row)
+
