@@ -60,7 +60,8 @@ flowchart LR
   ```
 - **Сверка дашборда с SQL (`evidence/06_bi_reconciliation.txt` и скриншот ниже):** при фильтре `dominant_category = 'mild'` и периоде `2024-10-03` — `2024-10-05` и BI, и прямой SQL-запрос возвращают одинаковые значения: `3` дня, взвешенная средняя температура `8.40 °C`, сумма осадков `32.00 мм`, доля дождливых часов `34.72 %`.
 
-![Дашборд dm.daily_weather_summary с фильтром периода](evidence/dashboard.png)
+Дашборд dm.daily_weather_summary с фильтром периода:
+<img width="1024" height="470" alt="image" src="https://github.com/user-attachments/assets/25f8aa21-d0c0-48bd-84a5-b082d0bce605" />
 
 ## 6. Дополнительные возможности
 
